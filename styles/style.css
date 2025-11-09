@@ -1,0 +1,44 @@
+:root{
+  --brand:#0077cc; --brand-dark:#005999; --bg:#f7f8fa; --card:#fff; --muted:#666;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  background:var(--bg); color:#222; text-align:center; padding-bottom:40px;
+}
+header{background:var(--brand); color:#fff; padding:18px 10px}
+header h1{margin:0;font-size:1.4rem}
+header p{margin:6px 0 0;font-size:0.95rem;opacity:0.95}
+
+main{max-width:980px;margin:22px auto;padding:12px}
+
+#courseSelect{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:20px}
+.course-btn{
+  min-width:150px;padding:14px;border-radius:10px;border:none;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;
+  box-shadow:0 6px 14px rgba(0,0,0,0.08);
+}
+.course-btn:hover{background:var(--brand-dark)}
+
+#exercise{background:var(--card);padding:24px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.06);margin:12px}
+#taskTitle{margin:0 0 10px}
+#taskText{font-size:1.12rem;margin:6px 0 12px;color:#111}
+
+#answerArea{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+input#userAnswer{
+  padding:10px 12px;border-radius:8px;border:1px solid #ccc;font-size:16px;width:62%;
+  max-width:600px;
+}
+button#checkBtn{padding:10px 14px;border-radius:8px;border:none;background:var(--brand);color:#fff;cursor:pointer}
+#feedback{min-height:22px;margin-top:12px;font-weight:600}
+#difficulty{color:var(--muted);margin-top:8px}
+
+progress{width:80%;height:14px;margin-top:12px;border-radius:8px;overflow:hidden}
+
+#controls{margin-top:14px;display:flex;gap:8px;justify-content:center;align-items:center}
+.small{padding:8px 10px;border-radius:8px;border:none;background:#e6e6e6;cursor:pointer}
+.small:hover{background:#d2d2d2}
+
+.hidden{display:none}
+#finish{background:var(--card);padding:24px;border-radius:12px;margin:18px}
